@@ -17,7 +17,7 @@ Add to this list and/or claim tasks here.
 | date and time  |      | 
 | SHA-256 and such |    | 
 | reflection & security |   | 
-| memory management |   | 
+| memory management |   | weak references, etc.
 | command line     |   | 
 | JSON     |  |
 | XML/HTML |  |
