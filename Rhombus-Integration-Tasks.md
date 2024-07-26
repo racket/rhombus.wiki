@@ -1,4 +1,4 @@
-Add to this list and/or claim tasks here.
+Add to this list and/or claim tasks here. "Claiming" can mean either that you're thinking about it an interested in discussing or actively work on it. If you're interested in working on something and there doesn't seem to be active work just now, contact people in in "who".
 
 | what    | who    | notes 
 ----------|--------|------
@@ -23,8 +23,8 @@ Add to this list and/or claim tasks here.
 | XML/HTML |  |
 | draw    |        | started
 | gui     |        | started
-| pict    | mflatt | substantially complete
-| slideshow | mflatt | started
+| pict    | @mflatt | substantially complete
+| slideshow | @mflatt | started
 | web server |   | 
 | units |   | ?
 
