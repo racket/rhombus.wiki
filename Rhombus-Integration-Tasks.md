@@ -1,4 +1,4 @@
-Add to this list and/or claim tasks here. "Claiming" can mean either that you're thinking about it an interested in discussing or actively work on it. If you're interested in working on something and there doesn't seem to be active work just now, contact people in in "who".
+Add to this list and/or claim tasks here. "Claiming" can mean either that you're thinking about it an interested in discussing or actively work on it. Please claim a task in some way that would allow someone to contact you (such as a Discord username or a link to something with an email address). If you're interested in working on something and there doesn't seem to be active work just now, contact someone in "who".
 
 | what    | who    | notes 
 ----------|--------|------
