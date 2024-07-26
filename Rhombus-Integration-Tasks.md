@@ -23,8 +23,8 @@ Add to this list and/or claim tasks here. "Claiming" can mean either that you're
 | XML/HTML |  |
 | draw    |        | started
 | gui     |        | started
-| pict    | @mflatt | substantially complete
-| slideshow | @mflatt | started
+| pict    | [mflatt](https://github.com/mflatt) | substantially complete
+| slideshow | [mflatt](https://github.com/mflatt) | started
 | web server |   | 
 | units |   | ?
 
