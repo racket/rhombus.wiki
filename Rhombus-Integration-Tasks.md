@@ -2,7 +2,7 @@ Add to this list and/or claim tasks here. "Claiming" can mean either that you're
 
 | what    | who    | notes 
 ----------|--------|------
-| #%module-begin |      | a way to make languages without resorting to `#lang racket/base`
+| `#%module-begin` |      | a way to make languages without resorting to `#lang racket/base`
 | collections |    | interfaces and implementations beyond the built-in ones
 | contracts |      | procedure annotations and more
 | regexp  | [Cooper](mailto:u1310898@utah.edu) | 
@@ -18,7 +18,7 @@ Add to this list and/or claim tasks here. "Claiming" can mean either that you're
 | SHA-256 and such |    | 
 | reflection & security |   | 
 | memory management |   | weak references, etc.
-| command line     |   | 
+| command line     | [usaoc](https://github.com/usaoc) | a more composable approach than `racket/cmdline`
 | JSON     |  |
 | XML/HTML |  |
 | draw    |        | started
