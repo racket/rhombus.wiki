@@ -20,7 +20,7 @@ Add to this list and/or claim tasks here. "Claiming" can mean either that you're
 | memory management |   | weak references, etc.
 | command line     | [usaoc](https://github.com/usaoc) | a more composable approach than `racket/cmdline`
 | JSON     |  |
-| XML/HTML |  |
+| XML/HTML | @AlexKnauth |
 | draw    |        | started
 | gui     |        | started
 | pict    | [mflatt](https://github.com/mflatt) | substantially complete
