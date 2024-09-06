@@ -8,7 +8,7 @@ Add to this list and/or claim tasks here. "Claiming" can mean either that you're
 | regexp  | [Cooper](mailto:u1310898@utah.edu) | 
 | serialization |    |
 | concurrency |    |
-| paths   |        | including some amount of `racket/path`
+| paths   | [samphillips](https://github.com/samdphillips) | including some amount of `racket/path`
 | ports   |        | including some amount of `racket/port`
 | networking |    | including HTML & SSL
 | filesystem   |        | including some amount of `racket/file`
