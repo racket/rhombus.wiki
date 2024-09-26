@@ -18,6 +18,7 @@ Add to this list and/or claim tasks here. "Claiming" can mean either that you're
 | SHA-256 and such |    | 
 | reflection & security |   | 
 | memory management |   | weak references, etc.
+| resource management |   | a more principled approach to `dynamic-wind`?
 | command line     | [usaoc](https://github.com/usaoc) | a more composable approach than `racket/cmdline`
 | JSON     |  |
 | XML/HTML | @AlexKnauth |
