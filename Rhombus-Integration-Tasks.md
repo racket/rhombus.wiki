@@ -4,11 +4,11 @@ Add to this list and/or claim tasks here. "Claiming" can mean either that you're
 ----------|--------|------
 | `#%module-begin` |      | a way to make languages without resorting to `#lang racket/base`
 | collections |    | interfaces and implementations beyond the built-in ones
-| contracts |      | procedure annotations and more
-| regexp  | [Cooper](mailto:u1310898@utah.edu) |  in place |
-| serialization |  [mflatt](https://github.com/mflatt)  | in place |
+| contracts |      | more needed?
+| regexp  | [Cooper](mailto:u1310898@utah.edu) |  in place
+| serialization |  [mflatt](https://github.com/mflatt)  | in place
 | concurrency |    |
-| paths   | [samphillips](https://github.com/samdphillips) | initial cut in place |
+| paths   | [samphillips](https://github.com/samdphillips) | initial cut in place
 | ports   |        | including some amount of `racket/port`
 | networking |    | including HTML & SSL
 | filesystem   |        | including some amount of `racket/file`
