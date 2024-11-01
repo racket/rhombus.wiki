@@ -6,7 +6,7 @@ Add to this list and/or claim tasks here. "Claiming" can mean either that you're
 | collections |    | interfaces and implementations beyond the built-in ones
 | contracts |      | procedure annotations and more
 | regexp  | [Cooper](mailto:u1310898@utah.edu) | 
-| serialization |    |
+| serialization |  [mflatt](https://github.com/mflatt)  | in place |
 | concurrency |    |
 | paths   | [samphillips](https://github.com/samdphillips) | WIP Branch: https://github.com/samdphillips/rhombus-prototype/tree/path-integration <br> including some amount of `racket/path`
 | ports   |        | including some amount of `racket/port`
