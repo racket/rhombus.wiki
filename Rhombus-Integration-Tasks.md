@@ -4,30 +4,35 @@ Add to this list and/or claim tasks here. "Claiming" can mean either that you're
 ----------|--------|------
 | `#%module-begin` |      | a way to make languages without resorting to `#lang racket/base`
 | collections |    | interfaces and implementations beyond the built-in ones
-| contracts |      | more needed?
-| regexp  | [Cooper](mailto:u1310898@utah.edu) |  in place
-| serialization |  [mflatt](https://github.com/mflatt)  | in place
 | concurrency |    |
-| paths   | [samphillips](https://github.com/samdphillips) | initial cut in place
-| ports   |        | including some amount of `racket/port`
 | networking |    | including HTML & SSL
-| filesystem   |        | including some amount of `racket/file`
-| strings |      | including some amount of `racket/string`
 | math    |      | 
 | date and time  |      | 
 | SHA-256 and such |    | 
 | reflection & security |   | 
 | memory management |   | weak references, etc.
-| resource management |   | a more principled approach to `dynamic-wind`?
 | command line     | [usaoc](https://github.com/usaoc) | a more composable approach than `racket/cmdline`
 | JSON     |  |
 | XML/HTML | @AlexKnauth |
 | draw    |        | started
 | gui     |        | started
-| pict    | [mflatt](https://github.com/mflatt) | substantially complete
-| slideshow | [mflatt](https://github.com/mflatt) | started
 | web server |   | 
 | units |   | ?
+
+Tasks that are mostly done
+
+| what    | who    | notes 
+----------|--------|------
+| paths   | [samphillips](https://github.com/samdphillips) | initial cut in place
+| ports   |        | including some amount of `racket/port`
+| filesystem   |        | including some amount of `racket/file`
+| strings |      | including some amount of `racket/string`
+| regexp  | [Cooper](mailto:u1310898@utah.edu) |  in place
+| serialization |  [mflatt](https://github.com/mflatt)  | in place
+| contracts |      | more needed? `->` as an annotation is in place, at least
+| resource management |   | `Closeable` and `Closeable.let`
+| pict    | [mflatt](https://github.com/mflatt) | substantially complete
+| slideshow | [mflatt](https://github.com/mflatt) | started
 
 Implementation Guidelines
 -------------------------
