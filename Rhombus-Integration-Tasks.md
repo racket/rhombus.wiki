@@ -5,7 +5,6 @@ Add to this list and/or claim tasks here. "Claiming" can mean either that you're
 | `#%module-begin` |      | a way to make languages without resorting to `#lang racket/base`
 | collections |    | interfaces and implementations beyond the built-in ones
 | concurrency |    |
-| networking |    | including HTML & SSL
 | math    |      | 
 | date and time  |      | 
 | SHA-256 and such |    | 
@@ -15,6 +14,7 @@ Add to this list and/or claim tasks here. "Claiming" can mean either that you're
 | JSON     |  |
 | XML/HTML | @AlexKnauth |
 | HTTP    | [mflatt](https://github.com/mflatt)  | started
+| SSL |    | 
 | draw    |        | started
 | gui     |        | started
 | web server |   | 
@@ -27,6 +27,7 @@ Tasks that are mostly done
 | paths   | [samphillips](https://github.com/samdphillips) | initial cut in place
 | ports   |        | including some amount of `racket/port`
 | filesystem   |        | including some amount of `racket/file`
+| TCP & UDP | |
 | strings |      | including some amount of `racket/string`
 | regexp  | [Cooper](mailto:u1310898@utah.edu) |  in place
 | serialization |  [mflatt](https://github.com/mflatt)  | in place
