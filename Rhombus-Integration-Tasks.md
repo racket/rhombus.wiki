@@ -14,6 +14,7 @@ Add to this list and/or claim tasks here. "Claiming" can mean either that you're
 | command line     | [usaoc](https://github.com/usaoc) | a more composable approach than `racket/cmdline`
 | JSON     |  |
 | XML/HTML | @AlexKnauth |
+| HTTP    | [mflatt](https://github.com/mflatt)  | started
 | draw    |        | started
 | gui     |        | started
 | web server |   | 
