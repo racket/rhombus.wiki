@@ -4,18 +4,14 @@ Add to this list and/or claim tasks here. "Claiming" can mean either that you're
 ----------|--------|------
 | `#%module-begin` |      | a way to make languages without resorting to `#lang racket/base`
 | collections |    | interfaces and implementations beyond the built-in ones
-| concurrency |    |
+| concurrency |    | started
 | math    |      | 
 | date and time  |      | 
 | SHA-256 and such |    | 
-| reflection & security |   | 
+| reflection & security |   |  started
 | memory management |   | weak references, etc.
-| command line     | [usaoc](https://github.com/usaoc) | a more composable approach than `racket/cmdline`
-| JSON     |  |
 | XML/HTML | @AlexKnauth |
-| URL & HTTP    | [mflatt](https://github.com/mflatt)  | started
 | SSL |    | 
-| draw    |        | started
 | gui     |        | started
 | web server |   | 
 | units |   | ?
@@ -35,6 +31,10 @@ Tasks that are mostly done
 | resource management |   | `Closeable` and `Closeable.let`
 | pict    | [mflatt](https://github.com/mflatt) | substantially complete
 | slideshow | [mflatt](https://github.com/mflatt) | started
+| JSON     | samphillips |
+| URL & HTTP    | [mflatt](https://github.com/mflatt)  | started
+| draw    |        | started
+| command line     | [usaoc](https://github.com/usaoc) | a more composable approach than `racket/cmdline`
 
 Implementation Guidelines
 -------------------------
