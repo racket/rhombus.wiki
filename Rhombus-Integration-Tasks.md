@@ -10,7 +10,7 @@ Add to this list and/or claim tasks here. "Claiming" can mean either that you're
 | SHA-256 and such |    | 
 | reflection & security |   |  started
 | memory management |   | weak references, etc.
-| XML/HTML | @AlexKnauth |
+| XML/HTML | @AlexKnauth, mflatt |
 | SSL |    | 
 | gui     |        | started
 | web server |   | 
