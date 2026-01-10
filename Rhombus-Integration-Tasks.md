@@ -2,19 +2,17 @@ Add to this list and/or claim tasks here. "Claiming" can mean either that you're
 
 | what    | who    | notes 
 ----------|--------|------
-| `#%module-begin` |      | a way to make languages without resorting to `#lang racket/base`
 | collections |    | interfaces and implementations beyond the built-in ones
 | concurrency |    | started
 | math    |      | 
-| date and time  |      | 
 | SHA-256 and such |    | 
 | reflection & security |   |  started
 | memory management |   | weak references, etc.
-| XML/HTML | @AlexKnauth, mflatt |
-| SSL |    | 
+| HTML | @AlexKnauth, mflatt |
 | gui     |        | started
 | web server |   | 
 | units |   | ?
+| ffi | mflatt |
 
 Tasks that are mostly done
 
@@ -35,6 +33,10 @@ Tasks that are mostly done
 | URL & HTTP    | [mflatt](https://github.com/mflatt)  | started
 | draw    |        | started
 | command line     | [usaoc](https://github.com/usaoc) | a more composable approach than `racket/cmdline`
+| date and time  |      | 
+| SSL |    | 
+| XML | @AlexKnauth, mflatt |
+| `#%module-begin` |      | a way to make languages without resorting to `#lang racket/base`
 
 Implementation Guidelines
 -------------------------
