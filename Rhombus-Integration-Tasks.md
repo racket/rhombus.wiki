@@ -12,7 +12,6 @@ Add to this list and/or claim tasks here. "Claiming" can mean either that you're
 | gui     |        | started
 | web server |   | 
 | units |   | ?
-| ffi | mflatt |
 
 Tasks that are mostly done
 
@@ -37,6 +36,7 @@ Tasks that are mostly done
 | SSL |    | 
 | XML | @AlexKnauth, mflatt |
 | `#%module-begin` |      | a way to make languages without resorting to `#lang racket/base`
+| ffi | mflatt |
 
 Implementation Guidelines
 -------------------------
