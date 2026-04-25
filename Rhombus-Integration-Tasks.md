@@ -3,11 +3,9 @@ Add to this list and/or claim tasks here. "Claiming" can mean either that you're
 | what    | who    | notes 
 ----------|--------|------
 | collections |    | interfaces and implementations beyond the built-in ones
-| concurrency |    | started
 | math    |      | 
 | SHA-256 and such |    | 
 | reflection & security |   |  started
-| memory management |   | weak references, etc.
 | HTML | @AlexKnauth, mflatt |
 | gui     |        | started
 | web server |   | 
@@ -37,6 +35,8 @@ Tasks that are mostly done
 | XML | @AlexKnauth, mflatt |
 | `#%module-begin` |      | a way to make languages without resorting to `#lang racket/base`
 | ffi | mflatt |
+| concurrency |    | started
+| memory management |   | weak references, etc.
 
 Implementation Guidelines
 -------------------------
