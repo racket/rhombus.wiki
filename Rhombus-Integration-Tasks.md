@@ -2,12 +2,11 @@ Add to this list and/or claim tasks here. "Claiming" can mean either that you're
 
 | what    | who    | notes 
 ----------|--------|------
-| collections |    | interfaces and implementations beyond the built-in ones
+| data structures |    | beyond the built-in ones?
+| gui     |        | mostly in place, missing pieces such as eventspaces
 | math    |      | 
 | plot
-| gui     |        | started
 | web server |   | 
-| units |   | ?
 
 Tasks that are mostly done
 
