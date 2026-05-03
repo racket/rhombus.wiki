@@ -4,6 +4,7 @@ Add to this list and/or claim tasks here. "Claiming" can mean either that you're
 ----------|--------|------
 | collections |    | interfaces and implementations beyond the built-in ones
 | math    |      | 
+| plot
 | gui     |        | started
 | web server |   | 
 | units |   | ?
