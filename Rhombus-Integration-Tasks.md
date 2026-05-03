@@ -4,9 +4,6 @@ Add to this list and/or claim tasks here. "Claiming" can mean either that you're
 ----------|--------|------
 | collections |    | interfaces and implementations beyond the built-in ones
 | math    |      | 
-| SHA-256 and such |    | 
-| reflection & security |   |  started
-| HTML | @AlexKnauth, mflatt |
 | gui     |        | started
 | web server |   | 
 | units |   | ?
@@ -37,6 +34,9 @@ Tasks that are mostly done
 | ffi | mflatt |
 | concurrency |    | started
 | memory management |   | weak references, etc.
+| HTML | @AlexKnauth, mflatt |
+| SHA-256 and such |    | 
+| reflection & security |   |  started
 
 Implementation Guidelines
 -------------------------
